@@ -1,0 +1,6 @@
+pandas==2.2.2
+requests==2.32.3
+psycopg2-binary==2.9.9
+pymongo==4.8.0
+python-dotenv==1.0.1
+prefect==2.19.9
